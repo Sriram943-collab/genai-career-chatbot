@@ -1,0 +1,19 @@
+2026-02-23 18:14:20.062 | ERROR    | backend.gemini_client:generate_response:27 - Gemini API error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-23 18:14:34.596 | ERROR    | backend.gemini_client:generate_response:27 - Gemini API error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-23 18:24:19.944 | INFO     | backend.gemini_client:generate_response:24 - Gemini API call successful
+2026-02-23 18:24:51.520 | INFO     | backend.gemini_client:generate_response:24 - Gemini API call successful
+2026-02-23 18:25:28.856 | INFO     | backend.gemini_client:generate_response:24 - Gemini API call successful
+2026-02-23 18:26:22.001 | INFO     | backend.gemini_client:generate_response:24 - Gemini API call successful
+2026-02-23 18:42:05.382 | INFO     | backend.gemini_client:generate_response:24 - Gemini API call successful
+2026-02-23 18:42:37.634 | INFO     | backend.gemini_client:generate_response:24 - Gemini API call successful
+2026-02-23 18:43:11.703 | INFO     | backend.gemini_client:generate_response:24 - Gemini API call successful
+2026-02-23 18:43:51.161 | INFO     | backend.gemini_client:generate_response:24 - Gemini API call successful
+2026-02-23 18:51:37 | ERROR | Gemini API error: Models.generate_content() got an unexpected keyword argument 'stream'
+2026-02-23 18:54:38 | INFO | Gemini API call successful
+2026-02-23 18:55:07 | INFO | Gemini API call successful
+2026-02-23 18:55:54 | INFO | Gemini API call successful
+2026-02-23 18:58:44 | INFO | Gemini API call successful
+2026-02-23 19:04:43 | INFO | Gemini API call successful
+2026-02-23 19:07:22 | INFO | Gemini API call successful
+2026-02-23 19:08:52 | INFO | Gemini API call successful
+2026-02-23 19:09:26 | INFO | Gemini API call successful
